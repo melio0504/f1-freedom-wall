@@ -13,7 +13,7 @@
   "main": "app.js",
   "scripts": {
     "dev": "node --watch app.js",
-    "db:tables": "node database/init-tables.js"
+    "seed": "node database/populatedb.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
