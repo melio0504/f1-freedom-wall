@@ -1,0 +1,30 @@
+{
+  "name": "f1-freedom-wall",
+  "version": "1.0.0",
+  "description": "A Formula 1 freedom wall with a retro aesthetic, where fans can anonymously share their thoughts and opinions.",
+  "homepage": "https://github.com/melio0504/f1-freedom-wall#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/melio0504/f1-freedom-wall.git"
+  },
+  "license": "MIT",
+  "author": "Romelio Teodoro <hello@romelioteodoro.dev> (https://romelioteodoro.dev)",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node --watch app.js",
+    "db:tables": "node database/init-tables.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.2.0",
+    "method-override": "^3.0.0",
+    "morgan": "^1.11.0",
+    "pg": "^8.22.0"
+  }
+}
